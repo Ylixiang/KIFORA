@@ -1,0 +1,287 @@
+/* 5.2 objective review */
+.oo-switch,
+.oo-kicker,
+.oo-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.oo-switch button {
+  font-weight: 550;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #d5e0e1;
+  color: #3b5f6e;
+  padding: 7px 13px;
+}
+.oo-switch button:hover {
+  background: #e2f5ee;
+  color: #006551;
+  border-color: #94cebc;
+}
+.oo-main {
+  display: grid;
+  grid-template-columns: minmax(315px, 0.88fr) minmax(0, 2fr);
+  align-items: start;
+  gap: 20px;
+  overflow-wrap: anywhere;
+}
+.oo-main > *,
+.oo-metric > *,
+.oo-pair > *,
+.oo-body > * {
+  min-width: 0;
+}
+.oo-stack,
+.oo-metric label,
+.oo-field,
+.oo-assist,
+.oo-inset,
+.oo-pair label {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 550;
+  color: #456373;
+}
+.oo-inset,
+.oo-assist {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #f2f7f8;
+  align-items: flex-start;
+  max-width: 100%;
+}
+.oo-assist > * {
+  width: 100%;
+  min-width: 0;
+  text-align: left;
+}
+.oo-edit textarea,
+.oo-body textarea {
+  font-size: 14px;
+  resize: vertical;
+  min-height: 77px;
+  line-height: 1.55;
+  padding: 10px 12px;
+  width: 100%;
+}
+.oo-switch button {
+  font-size: 14px;
+  flex: 1;
+}
+.oo-switch .selected,
+.oo-switch .selected:hover {
+  background: #0b6863;
+  color: white;
+  border-color: #0a6660;
+}
+.oo-metric,
+.oo-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 100px;
+  gap: 10px;
+}
+.oo-metric select,
+.oo-pair select,
+.oo-field input {
+  width: 100%;
+  font-size: 14px;
+  min-width: 0;
+}
+.oo-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.oo-main small,
+.oo-inset small,
+.oo-block small {
+  display: block;
+  color: #56707d;
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+.oo-main .oo-summary {
+  background: #123d47;
+  color: #fff;
+  border-radius: 16px;
+  padding: 22px 26px;
+  box-shadow: 0 3px 8px #0e3c440a;
+  display: grid;
+  gap: 12px;
+  line-height: 1.66;
+}
+.oo-summary .oo-kicker {
+  color: #8ce5ce;
+  font-size: 13px;
+  letter-spacing: 0.065em;
+  font-weight: 600;
+}
+.oo-summary .pill {
+  background: #254f59;
+  color: #cef5ec;
+}
+.oo-summary h2 {
+  color: #fff;
+  font-size: 26px;
+  line-height: 1.3;
+}
+.oo-summary p {
+  font-size: 15px;
+  color: #e0edf0;
+}
+.oo-summary .oo-proposal {
+  font-size: 15px;
+  background: #214f58;
+  border-left: 3px solid #5ecfb0;
+  border-radius: 0 7px 7px 0;
+  padding: 11px 15px;
+}
+.oo-proposal strong {
+  display: inline-block;
+  color: #a6f6de;
+  margin-right: 15px;
+}
+.oo-main .oo-summary small {
+  color: #bed8dd;
+}
+.oo-chart {
+  display: grid;
+  gap: 0;
+}
+.oo-chart-row {
+  display: grid;
+  grid-template-columns: 85px minmax(90px, 1fr) 68px minmax(115px, 23%);
+  gap: 18px;
+  align-items: center;
+  border-top: 1px solid #ebeff0;
+  padding: 9px 0;
+}
+.oo-chart-row:first-child {
+  border: 0;
+}
+.oo-chart-row > span:last-child,
+.oo-axis {
+  font-size: 13px;
+  color: #52707e;
+}
+.oo-chart-row strong,
+.oo-chart-row > span:nth-child(3) {
+  text-align: right;
+}
+.oo-track {
+  height: 13px;
+  border-radius: 4px;
+  position: relative;
+  background: #edf2f3;
+}
+.oo-track:before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  bottom: -4px;
+  background: #91a9ac;
+  width: 1px;
+}
+.oo-track i {
+  height: 100%;
+  position: absolute;
+  border-radius: 4px;
+}
+.oo-track.oo-blank {
+  background: repeating-linear-gradient(130deg, #f3f6f7, #f3f6f7 5px, #e6eeef 5px, #e6eeef 7px);
+}
+.oo-main details summary,
+.oo-block summary {
+  cursor: pointer;
+  color: #166a61;
+  font-size: 14px;
+  font-weight: 600;
+}
+.oo-main details[open] summary,
+.oo-block[open] summary {
+  margin-bottom: 13px;
+}
+.re-page .oo-block {
+  padding: 17px 21px;
+  display: block;
+}
+.oo-block .col,
+.oo-assist,
+.oo-stack,
+.oo-main .oo-edit {
+  gap: 12px;
+}
+.oo-check {
+  font-size: 14px;
+}
+.oo-rows {
+  max-height: 340px;
+  overflow: auto;
+}
+.oo-rows .scroll {
+  overflow: visible;
+}
+.oo-main table td {
+  font-size: 13px;
+}
+.oo-edit .btn.primary {
+  min-height: 42px;
+}
+.oo-main .oo-body > .row h3 {
+  font-size: 19px;
+}
+@media (max-width: 940px) {
+  .oo-main {
+    grid-template-columns: 1fr;
+  }
+  .oo-main .oo-body {
+    grid-row: 1;
+  }
+  .oo-main {
+    gap: 15px;
+  }
+  .oo-main .card,
+  .oo-main .oo-summary {
+    padding: 17px;
+  }
+
+  .oo-main .oo-summary h2 {
+    font-size: 21px;
+  }
+}
+@media (max-width: 620px) {
+  .oo-chart-row {
+    grid-template-columns: 56px minmax(40px, 1fr) 56px;
+    gap: 8px;
+  }
+  .oo-chart-row > span:last-child {
+    grid-column: 2/4;
+  }
+  .oo-axis > span:last-child {
+    display: none;
+  }
+  .oo-chart-row b,
+  .oo-chart-row strong {
+    font-size: 13px;
+  }
+  .oo-main small {
+    font-size: 12px;
+  }
+  .oo-main .oo-block {
+    padding: 14px;
+  }
+
+  .oo-summary .oo-proposal {
+    font-size: 14px;
+  }
+  .oo-main textarea {
+    font-size: 16px;
+  }
+}

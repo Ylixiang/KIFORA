@@ -1,0 +1,5 @@
+numpy==2.4.6
+requests==2.32.5
+openpyxl==3.1.5
+python-docx==1.2.0
+pypdf==6.11.0
